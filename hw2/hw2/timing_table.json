@@ -1,0 +1,254 @@
+[
+ {
+  "scene": "Dragon",
+  "sah": {
+   "build": 0.568,
+   "render": 23.762,
+   "estimate": null
+  },
+  "midpoint": {
+   "build": 0.159,
+   "render": 27.585,
+   "estimate": null
+  },
+  "brute": {
+   "build": null,
+   "render": null,
+   "estimate": 98522
+  }
+ },
+ {
+  "scene": "Stadium",
+  "sah": {
+   "build": 0.617,
+   "render": 0.542,
+   "estimate": null
+  },
+  "midpoint": {
+   "build": 0.182,
+   "render": 0.616,
+   "estimate": null
+  },
+  "brute": {
+   "build": null,
+   "render": null,
+   "estimate": 10565
+  }
+ },
+ {
+  "scene": "Forest",
+  "sah": {
+   "build": 5.709,
+   "render": 0.87,
+   "estimate": null
+  },
+  "midpoint": {
+   "build": 1.14,
+   "render": 0.929,
+   "estimate": null
+  },
+  "brute": {
+   "build": null,
+   "render": null,
+   "estimate": 79746
+  }
+ },
+ {
+  "scene": "Sponza",
+  "sah": {
+   "build": 0.165,
+   "render": 2.114,
+   "estimate": null
+  },
+  "midpoint": {
+   "build": 0.032,
+   "render": 2.327,
+   "estimate": null
+  },
+  "brute": {
+   "build": null,
+   "render": null,
+   "estimate": 3484
+  }
+ },
+ {
+  "scene": "WhiteLands",
+  "sah": {
+   "build": 1.272,
+   "render": 11.678,
+   "estimate": null
+  },
+  "midpoint": {
+   "build": 0.276,
+   "render": 12.859,
+   "estimate": null
+  },
+  "brute": {
+   "build": null,
+   "render": null,
+   "estimate": 173727
+  }
+ },
+ {
+  "scene": "BarcelonaPavilion",
+  "sah": {
+   "build": 19.394,
+   "render": 74.955,
+   "estimate": null
+  },
+  "midpoint": {
+   "build": 4.908,
+   "render": 97.454,
+   "estimate": null
+  },
+  "brute": {
+   "build": null,
+   "render": null,
+   "estimate": null
+  }
+ },
+ {
+  "scene": "BarcelonaPavilionSunOnly",
+  "sah": {
+   "build": 18.212,
+   "render": 3.769,
+   "estimate": null
+  },
+  "midpoint": {
+   "build": 4.053,
+   "render": 4.173,
+   "estimate": null
+  },
+  "brute": {
+   "build": null,
+   "render": null,
+   "estimate": null
+  }
+ },
+ {
+  "scene": "SanMiguel",
+  "sah": {
+   "build": 9.122,
+   "render": 1.866,
+   "estimate": null
+  },
+  "midpoint": {
+   "build": 2.381,
+   "render": 2.487,
+   "estimate": null
+  },
+  "brute": {
+   "build": null,
+   "render": null,
+   "estimate": null
+  }
+ },
+ {
+  "scene": "Crown",
+  "sah": {
+   "build": 2.129,
+   "render": 4.003,
+   "estimate": null
+  },
+  "midpoint": {
+   "build": 0.443,
+   "render": 4.96,
+   "estimate": null
+  },
+  "brute": {
+   "build": null,
+   "render": null,
+   "estimate": null
+  }
+ },
+ {
+  "scene": "Barbershop",
+  "sah": {
+   "build": 13.046,
+   "render": 44.718,
+   "estimate": null
+  },
+  "midpoint": {
+   "build": 3.059,
+   "render": 67.587,
+   "estimate": null
+  },
+  "brute": {
+   "build": null,
+   "render": null,
+   "estimate": null
+  }
+ },
+ {
+  "scene": "BarbershopSunOnly",
+  "sah": {
+   "build": 12.852,
+   "render": 42.259,
+   "estimate": null
+  },
+  "midpoint": {
+   "build": 3.024,
+   "render": 62.195,
+   "estimate": null
+  },
+  "brute": {
+   "build": null,
+   "render": null,
+   "estimate": null
+  }
+ },
+ {
+  "scene": "Chess",
+  "sah": {
+   "build": 0.028,
+   "render": 0.831,
+   "estimate": null
+  },
+  "midpoint": {
+   "build": 0.006,
+   "render": 1.079,
+   "estimate": null
+  },
+  "brute": {
+   "build": null,
+   "render": null,
+   "estimate": null
+  }
+ },
+ {
+  "scene": "FishyCat",
+  "sah": {
+   "build": 13.852,
+   "render": 2.336,
+   "estimate": null
+  },
+  "midpoint": {
+   "build": 3.563,
+   "render": 3.059,
+   "estimate": null
+  },
+  "brute": {
+   "build": null,
+   "render": null,
+   "estimate": null
+  }
+ },
+ {
+  "scene": "AtticCloseup",
+  "sah": {
+   "build": 0.084,
+   "render": 1.957,
+   "estimate": null
+  },
+  "midpoint": {
+   "build": 0.021,
+   "render": 2.866,
+   "estimate": null
+  },
+  "brute": {
+   "build": null,
+   "render": null,
+   "estimate": null
+  }
+ }
+]

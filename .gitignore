@@ -1,0 +1,20 @@
+# archives
+*.zip
+
+# build output
+build*/
+
+# generated output
+renders/
+timing/
+
+# large assets (download separately)
+models/
+films/
+reference_renders/
+reference_hw2/
+denoiser/
+
+# OS / editor junk
+.DS_Store
+.Rhistory
